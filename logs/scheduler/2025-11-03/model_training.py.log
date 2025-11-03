@@ -1,0 +1,185 @@
+[2025-11-03T16:16:24.883+0000] {processor.py:156} INFO - Started process (PID=176) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:16:24.885+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:16:24.886+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:24.886+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:16:26.551+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:16:26.563+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.684 seconds
+[2025-11-03T16:16:57.094+0000] {processor.py:156} INFO - Started process (PID=197) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:16:57.100+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:16:57.102+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:57.101+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:16:58.804+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:16:58.819+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.734 seconds
+[2025-11-03T16:17:29.367+0000] {processor.py:156} INFO - Started process (PID=293) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:17:29.369+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:17:29.369+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:17:29.369+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:17:30.222+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:17:30.233+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.872 seconds
+[2025-11-03T16:18:00.772+0000] {processor.py:156} INFO - Started process (PID=311) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:18:00.773+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:18:00.774+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:18:00.774+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:18:01.531+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:18:01.539+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.772 seconds
+[2025-11-03T16:18:32.178+0000] {processor.py:156} INFO - Started process (PID=329) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:18:32.179+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:18:32.179+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:18:32.179+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:18:32.934+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:18:32.942+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.768 seconds
+[2025-11-03T16:19:03.566+0000] {processor.py:156} INFO - Started process (PID=347) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:19:03.567+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:19:03.567+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:19:03.567+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:19:04.235+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:19:04.243+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.681 seconds
+[2025-11-03T16:19:34.570+0000] {processor.py:156} INFO - Started process (PID=365) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:19:34.570+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:19:34.571+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:19:34.571+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:19:35.363+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:19:35.373+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.806 seconds
+[2025-11-03T16:20:05.560+0000] {processor.py:156} INFO - Started process (PID=383) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:20:05.561+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:20:05.562+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:20:05.561+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:20:06.308+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:20:06.317+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.763 seconds
+[2025-11-03T16:20:37.118+0000] {processor.py:156} INFO - Started process (PID=401) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:20:37.119+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:20:37.120+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:20:37.120+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:20:37.898+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:20:37.912+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.797 seconds
+[2025-11-03T16:21:08.258+0000] {processor.py:156} INFO - Started process (PID=419) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:21:08.259+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:21:08.260+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:21:08.260+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:21:09.062+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:21:09.073+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.819 seconds
+[2025-11-03T16:21:39.481+0000] {processor.py:156} INFO - Started process (PID=437) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:21:39.483+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:21:39.484+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:21:39.484+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:21:40.279+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:21:40.300+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.837 seconds
+[2025-11-03T16:24:19.826+0000] {processor.py:156} INFO - Started process (PID=175) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:24:19.827+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:24:19.830+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:24:19.830+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:24:21.429+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:24:21.436+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.614 seconds
+[2025-11-03T16:24:51.987+0000] {processor.py:156} INFO - Started process (PID=198) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:24:51.997+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:24:52.004+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:24:52.004+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:24:54.374+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:24:54.407+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 2.560 seconds
+[2025-11-03T16:25:24.783+0000] {processor.py:156} INFO - Started process (PID=292) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:25:24.784+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:25:24.784+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:25:24.784+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:25:25.752+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:25:25.759+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.978 seconds
+[2025-11-03T16:25:56.144+0000] {processor.py:156} INFO - Started process (PID=310) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:25:56.145+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:25:56.145+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:25:56.145+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:25:56.865+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:25:56.875+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.748 seconds
+[2025-11-03T16:26:27.163+0000] {processor.py:156} INFO - Started process (PID=328) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:26:27.164+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:26:27.165+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:26:27.165+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:26:27.978+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:26:27.985+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.828 seconds
+[2025-11-03T16:30:48.538+0000] {processor.py:156} INFO - Started process (PID=176) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:30:48.540+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:30:48.544+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:30:48.544+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:30:50.480+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:30:50.499+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.964 seconds
+[2025-11-03T16:31:20.874+0000] {processor.py:156} INFO - Started process (PID=315) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:31:20.875+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:31:20.878+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:31:20.877+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:31:22.212+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:31:22.245+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.375 seconds
+[2025-11-03T16:31:52.483+0000] {processor.py:156} INFO - Started process (PID=333) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:31:52.485+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:31:52.486+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:31:52.486+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:31:53.896+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:31:53.921+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.443 seconds
+[2025-11-03T16:32:24.248+0000] {processor.py:156} INFO - Started process (PID=351) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:32:24.251+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:32:24.252+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:32:24.252+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:32:25.338+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:32:25.358+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.114 seconds
+[2025-11-03T16:32:56.156+0000] {processor.py:156} INFO - Started process (PID=369) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:32:56.162+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:32:56.163+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:32:56.163+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:32:58.217+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:32:58.249+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 2.104 seconds
+[2025-11-03T16:33:28.738+0000] {processor.py:156} INFO - Started process (PID=387) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:33:28.743+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:33:28.745+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:33:28.745+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:33:31.075+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:33:31.094+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 2.371 seconds
+[2025-11-03T16:34:01.607+0000] {processor.py:156} INFO - Started process (PID=405) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:34:01.609+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:34:01.610+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:34:01.610+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:34:03.313+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:34:03.357+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.753 seconds
+[2025-11-03T16:34:34.136+0000] {processor.py:156} INFO - Started process (PID=483) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:34:34.138+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:34:34.140+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:34:34.140+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:34:35.283+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:34:35.299+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.170 seconds
+[2025-11-03T16:35:05.440+0000] {processor.py:156} INFO - Started process (PID=627) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:35:05.442+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:35:05.448+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:35:05.446+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:35:07.139+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:35:07.153+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.718 seconds
+[2025-11-03T16:35:38.061+0000] {processor.py:156} INFO - Started process (PID=645) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:35:38.062+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:35:38.063+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:35:38.063+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:35:39.853+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:35:39.879+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.821 seconds
+[2025-11-03T16:36:10.703+0000] {processor.py:156} INFO - Started process (PID=663) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:36:10.719+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:36:10.723+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:36:10.722+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:36:12.739+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:36:12.753+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 2.080 seconds
+[2025-11-03T16:36:43.626+0000] {processor.py:156} INFO - Started process (PID=681) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:36:43.634+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:36:43.645+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:36:43.644+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:36:45.540+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:36:45.569+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.960 seconds
+[2025-11-03T16:37:16.721+0000] {processor.py:156} INFO - Started process (PID=699) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:37:16.843+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:37:16.846+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:37:16.846+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:37:19.352+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:37:19.382+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 2.688 seconds
+[2025-11-03T16:37:50.434+0000] {processor.py:156} INFO - Started process (PID=717) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:37:50.447+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:37:50.483+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:37:50.482+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:37:52.279+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:37:52.299+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.889 seconds
+[2025-11-03T16:38:23.431+0000] {processor.py:156} INFO - Started process (PID=735) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:38:23.447+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:38:23.450+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:38:23.450+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:38:28.433+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:38:28.530+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 5.140 seconds
+[2025-11-03T16:38:58.847+0000] {processor.py:156} INFO - Started process (PID=825) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:38:58.849+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:38:58.849+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:38:58.849+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:38:59.861+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:38:59.878+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.038 seconds
+[2025-11-03T16:39:30.383+0000] {processor.py:156} INFO - Started process (PID=843) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:39:30.384+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:39:30.385+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:39:30.385+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:39:31.374+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:39:31.390+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.015 seconds
+[2025-11-03T16:40:01.766+0000] {processor.py:156} INFO - Started process (PID=861) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:40:01.767+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:40:01.767+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:40:01.767+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:40:02.749+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:40:02.766+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.004 seconds
+[2025-11-03T16:40:33.338+0000] {processor.py:156} INFO - Started process (PID=879) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:40:33.340+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:40:33.341+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:40:33.341+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:40:34.752+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:40:34.760+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 1.426 seconds
+[2025-11-03T16:41:05.023+0000] {processor.py:156} INFO - Started process (PID=900) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:41:05.024+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:41:05.025+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:41:05.025+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:41:05.977+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:41:05.988+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.972 seconds
+[2025-11-03T16:41:36.605+0000] {processor.py:156} INFO - Started process (PID=920) to work on /opt/airflow/dags/model_training.py
+[2025-11-03T16:41:36.608+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/model_training.py for tasks to queue
+[2025-11-03T16:41:36.610+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:41:36.610+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/model_training.py
+[2025-11-03T16:41:37.524+0000] {processor.py:811} WARNING - No viable dags retrieved from /opt/airflow/dags/model_training.py
+[2025-11-03T16:41:37.533+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/model_training.py took 0.935 seconds

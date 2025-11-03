@@ -1,0 +1,1 @@
+{"columns": ["Flow_Rate_m3h", "Line_to_Line_Voltage", "Current_Amps", "Power_Factor", "Hour_of_Day", "Day_of_Week", "Month", "Is_Weekend", "Flow_Rate_sq", "Rolling_Avg_Current", "Rolling_Std_Current", "Lag_1_Current"], "data": [[595.5, 410.1, 170.2, 0.92, 10, 2, 6, 0, 276150.25, 175.0, 0.5, 174.8]]}

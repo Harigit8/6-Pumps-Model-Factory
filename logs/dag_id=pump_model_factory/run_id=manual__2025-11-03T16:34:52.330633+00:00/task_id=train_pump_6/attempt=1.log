@@ -1,0 +1,52 @@
+[2025-11-03T16:34:54.665+0000] {taskinstance.py:1125} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: pump_model_factory.train_pump_6 manual__2025-11-03T16:34:52.330633+00:00 [queued]>
+[2025-11-03T16:34:54.732+0000] {taskinstance.py:1125} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: pump_model_factory.train_pump_6 manual__2025-11-03T16:34:52.330633+00:00 [queued]>
+[2025-11-03T16:34:54.735+0000] {taskinstance.py:1331} INFO - Starting attempt 1 of 1
+[2025-11-03T16:34:54.813+0000] {taskinstance.py:1350} INFO - Executing <Task(BashOperator): train_pump_6> on 2025-11-03 16:34:52.330633+00:00
+[2025-11-03T16:34:54.844+0000] {standard_task_runner.py:57} INFO - Started process 502 to run task
+[2025-11-03T16:34:54.875+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'pump_model_factory', 'train_pump_6', 'manual__2025-11-03T16:34:52.330633+00:00', '--job-id', '23', '--raw', '--subdir', 'DAGS_FOLDER/pump_model_factory.py', '--cfg-path', '/tmp/tmpb4hqysrb']
+[2025-11-03T16:34:54.896+0000] {standard_task_runner.py:85} INFO - Job 23: Subtask train_pump_6
+[2025-11-03T16:34:54.945+0000] {logging_mixin.py:149} WARNING - /home/***/.local/lib/python3.7/site-packages/***/settings.py:188 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2025-11-03T16:34:55.043+0000] {task_command.py:410} INFO - Running <TaskInstance: pump_model_factory.train_pump_6 manual__2025-11-03T16:34:52.330633+00:00 [running]> on host c97b4af25940
+[2025-11-03T16:34:55.250+0000] {taskinstance.py:1570} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='pump_model_factory' AIRFLOW_CTX_TASK_ID='train_pump_6' AIRFLOW_CTX_EXECUTION_DATE='2025-11-03T16:34:52.330633+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-03T16:34:52.330633+00:00'
+[2025-11-03T16:34:55.253+0000] {subprocess.py:63} INFO - Tmp dir root location: 
+ /tmp
+[2025-11-03T16:34:55.255+0000] {subprocess.py:75} INFO - Running command: ['/bin/bash', '-c', 'python /opt/***/dags/model_training.py --config /opt/***/dags/params.yaml --pump_id pump_6']
+[2025-11-03T16:34:55.267+0000] {subprocess.py:86} INFO - Output:
+[2025-11-03T16:35:00.091+0000] {subprocess.py:93} INFO - 2025/11/03 16:35:00 WARNING mlflow.utils.git_utils: Failed to import Git (the Git executable is probably not on your PATH), so Git SHA is not available. Error: Failed to initialize: Bad git executable.
+[2025-11-03T16:35:00.113+0000] {subprocess.py:93} INFO - The git executable must be specified in one of the following ways:
+[2025-11-03T16:35:00.116+0000] {subprocess.py:93} INFO -     - be included in your $PATH
+[2025-11-03T16:35:00.116+0000] {subprocess.py:93} INFO -     - be set via $GIT_PYTHON_GIT_EXECUTABLE
+[2025-11-03T16:35:00.118+0000] {subprocess.py:93} INFO -     - explicitly set via git.refresh(<full-path-to-git-executable>)
+[2025-11-03T16:35:00.119+0000] {subprocess.py:93} INFO - 
+[2025-11-03T16:35:00.120+0000] {subprocess.py:93} INFO - All git commands will error until this is rectified.
+[2025-11-03T16:35:00.120+0000] {subprocess.py:93} INFO - 
+[2025-11-03T16:35:00.121+0000] {subprocess.py:93} INFO - This initial message can be silenced or aggravated in the future by setting the
+[2025-11-03T16:35:00.123+0000] {subprocess.py:93} INFO - $GIT_PYTHON_REFRESH environment variable. Use one of the following values:
+[2025-11-03T16:35:00.124+0000] {subprocess.py:93} INFO -     - quiet|q|silence|s|silent|none|n|0: for no message or exception
+[2025-11-03T16:35:00.124+0000] {subprocess.py:93} INFO -     - warn|w|warning|log|l|1: for a warning message (logging level CRITICAL, displayed by default)
+[2025-11-03T16:35:00.132+0000] {subprocess.py:93} INFO -     - error|e|exception|raise|r|2: for a raised exception
+[2025-11-03T16:35:00.135+0000] {subprocess.py:93} INFO - 
+[2025-11-03T16:35:00.141+0000] {subprocess.py:93} INFO - Example:
+[2025-11-03T16:35:00.142+0000] {subprocess.py:93} INFO -     export GIT_PYTHON_REFRESH=quiet
+[2025-11-03T16:35:00.143+0000] {subprocess.py:93} INFO - 
+[2025-11-03T16:38:52.609+0000] {subprocess.py:93} INFO - /home/***/.local/lib/python3.7/site-packages/mlflow/models/signature.py:129: UserWarning: Hint: Inferred schema contains integer column(s). Integer columns in Python cannot represent missing values. If your input data contains missing values at inference time, it will be encoded as floats and will cause a schema enforcement error. The best way to avoid this problem is to infer the model schema based on a realistic data sample (training dataset) that includes missing values. Alternatively, you can declare integer columns as doubles (float64) whenever these columns may have missing values. See `Handling Integers With Missing Values <https://www.mlflow.org/docs/latest/models.html#handling-integers-with-missing-values>`_ for more details.
+[2025-11-03T16:38:52.612+0000] {subprocess.py:93} INFO -   inputs = _infer_schema(model_input)
+[2025-11-03T16:38:52.612+0000] {subprocess.py:93} INFO - /home/***/.local/lib/python3.7/site-packages/_distutils_hack/__init__.py:33: UserWarning: Setuptools is replacing distutils.
+[2025-11-03T16:38:52.613+0000] {subprocess.py:93} INFO -   warnings.warn("Setuptools is replacing distutils.")
+[2025-11-03T16:38:52.614+0000] {subprocess.py:93} INFO - Training model for pump: pump_6
+[2025-11-03T16:38:52.615+0000] {subprocess.py:93} INFO - Looking for config at: /opt/***/dags/params.yaml
+[2025-11-03T16:38:52.616+0000] {subprocess.py:93} INFO - --- Loading Data and Params ---
+[2025-11-03T16:38:52.617+0000] {subprocess.py:93} INFO - Looking for data at: /opt/***/data/processed/featured_pump_data.csv
+[2025-11-03T16:38:52.617+0000] {subprocess.py:93} INFO - Total records in data: 89918
+[2025-11-03T16:38:52.620+0000] {subprocess.py:93} INFO - Unique Pump_IDs in data: [4 5 6 3 2 1]
+[2025-11-03T16:38:52.620+0000] {subprocess.py:93} INFO - Records for pump pump_6: 15162
+[2025-11-03T16:38:52.621+0000] {subprocess.py:93} INFO - Number of samples: 15162
+[2025-11-03T16:38:52.622+0000] {subprocess.py:93} INFO - --- Starting MLflow Experiment ---
+[2025-11-03T16:38:52.623+0000] {subprocess.py:93} INFO - CV RMSE: 1.6010 ± 0.3965
+[2025-11-03T16:38:52.624+0000] {subprocess.py:93} INFO - Test metrics: {'rmse': 1.0854941554410544, 'r2': 0.984459491752888}
+[2025-11-03T16:38:52.625+0000] {subprocess.py:93} INFO - Model saved as models/xgb_pump_model_pump_6.pkl
+[2025-11-03T16:38:52.625+0000] {subprocess.py:93} INFO - Model logged to MLflow with run ID: 9d4e7ad3225f4e6182bf0df53c38bd6e
+[2025-11-03T16:38:53.289+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-11-03T16:38:53.403+0000] {taskinstance.py:1373} INFO - Marking task as SUCCESS. dag_id=pump_model_factory, task_id=train_pump_6, execution_date=20251103T163452, start_date=20251103T163454, end_date=20251103T163853
+[2025-11-03T16:38:53.468+0000] {local_task_job_runner.py:232} INFO - Task exited with return code 0
+[2025-11-03T16:38:53.537+0000] {taskinstance.py:2674} INFO - 0 downstream tasks scheduled from follow-on schedule check

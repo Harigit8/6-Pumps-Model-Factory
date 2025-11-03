@@ -1,0 +1,55 @@
+[2025-11-03T16:24:54.798+0000] {taskinstance.py:1125} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: pump_model_factory.train_pump_2 manual__2025-11-03T16:24:50.094024+00:00 [queued]>
+[2025-11-03T16:24:54.822+0000] {taskinstance.py:1125} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: pump_model_factory.train_pump_2 manual__2025-11-03T16:24:50.094024+00:00 [queued]>
+[2025-11-03T16:24:54.823+0000] {taskinstance.py:1331} INFO - Starting attempt 1 of 1
+[2025-11-03T16:24:54.849+0000] {taskinstance.py:1350} INFO - Executing <Task(BashOperator): train_pump_2> on 2025-11-03 16:24:50.094024+00:00
+[2025-11-03T16:24:54.853+0000] {standard_task_runner.py:57} INFO - Started process 219 to run task
+[2025-11-03T16:24:54.857+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'pump_model_factory', 'train_pump_2', 'manual__2025-11-03T16:24:50.094024+00:00', '--job-id', '12', '--raw', '--subdir', 'DAGS_FOLDER/pump_model_factory.py', '--cfg-path', '/tmp/tmpaeiiv6dg']
+[2025-11-03T16:24:54.860+0000] {standard_task_runner.py:85} INFO - Job 12: Subtask train_pump_2
+[2025-11-03T16:24:54.887+0000] {logging_mixin.py:149} WARNING - /home/***/.local/lib/python3.7/site-packages/***/settings.py:188 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2025-11-03T16:24:54.940+0000] {task_command.py:410} INFO - Running <TaskInstance: pump_model_factory.train_pump_2 manual__2025-11-03T16:24:50.094024+00:00 [running]> on host fe6593e8c8ae
+[2025-11-03T16:24:55.055+0000] {taskinstance.py:1570} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='pump_model_factory' AIRFLOW_CTX_TASK_ID='train_pump_2' AIRFLOW_CTX_EXECUTION_DATE='2025-11-03T16:24:50.094024+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-03T16:24:50.094024+00:00'
+[2025-11-03T16:24:55.059+0000] {subprocess.py:63} INFO - Tmp dir root location: 
+ /tmp
+[2025-11-03T16:24:55.060+0000] {subprocess.py:75} INFO - Running command: ['/bin/bash', '-c', 'python /opt/***/dags/model_training.py --config /opt/***/dags/params.yaml --pump_id pump_2']
+[2025-11-03T16:24:55.075+0000] {subprocess.py:86} INFO - Output:
+[2025-11-03T16:24:59.029+0000] {subprocess.py:93} INFO - Training model for pump: pump_2
+[2025-11-03T16:24:59.035+0000] {subprocess.py:93} INFO - Looking for config at: /opt/***/dags/params.yaml
+[2025-11-03T16:24:59.036+0000] {subprocess.py:93} INFO - --- Loading Data and Params ---
+[2025-11-03T16:24:59.037+0000] {subprocess.py:93} INFO - Looking for data at: /opt/***/data/processed/featured_pump_data.csv
+[2025-11-03T16:24:59.039+0000] {subprocess.py:93} INFO - Total records in data: 89918
+[2025-11-03T16:24:59.040+0000] {subprocess.py:93} INFO - Unique Pump_IDs in data: [4 5 6 3 2 1]
+[2025-11-03T16:24:59.041+0000] {subprocess.py:93} INFO - Records for pump pump_2: 14906
+[2025-11-03T16:24:59.043+0000] {subprocess.py:93} INFO - Number of samples: 14906
+[2025-11-03T16:24:59.043+0000] {subprocess.py:93} INFO - --- Starting MLflow Experiment ---
+[2025-11-03T16:24:59.044+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2025-11-03T16:24:59.044+0000] {subprocess.py:93} INFO -   File "/opt/***/dags/model_training.py", line 138, in <module>
+[2025-11-03T16:24:59.045+0000] {subprocess.py:93} INFO -     train_model(config_path=args.config, pump_id=args.pump_id)
+[2025-11-03T16:24:59.045+0000] {subprocess.py:93} INFO -   File "/opt/***/dags/model_training.py", line 61, in train_model
+[2025-11-03T16:24:59.046+0000] {subprocess.py:93} INFO -     mlflow.set_experiment("Pump_Efficiency_Prediction")
+[2025-11-03T16:24:59.047+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.7/site-packages/mlflow/tracking/fluent.py", line 114, in set_experiment
+[2025-11-03T16:24:59.047+0000] {subprocess.py:93} INFO -     experiment = client.get_experiment_by_name(experiment_name)
+[2025-11-03T16:24:59.048+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.7/site-packages/mlflow/tracking/client.py", line 585, in get_experiment_by_name
+[2025-11-03T16:24:59.049+0000] {subprocess.py:93} INFO -     return self._tracking_client.get_experiment_by_name(name)
+[2025-11-03T16:24:59.049+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.7/site-packages/mlflow/tracking/_tracking_service/client.py", line 241, in get_experiment_by_name
+[2025-11-03T16:24:59.050+0000] {subprocess.py:93} INFO -     return self.store.get_experiment_by_name(name)
+[2025-11-03T16:24:59.051+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.7/site-packages/mlflow/store/tracking/rest_store.py", line 332, in get_experiment_by_name
+[2025-11-03T16:24:59.052+0000] {subprocess.py:93} INFO -     raise e
+[2025-11-03T16:24:59.053+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.7/site-packages/mlflow/store/tracking/rest_store.py", line 319, in get_experiment_by_name
+[2025-11-03T16:24:59.053+0000] {subprocess.py:93} INFO -     response_proto = self._call_endpoint(GetExperimentByName, req_body)
+[2025-11-03T16:24:59.054+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.7/site-packages/mlflow/store/tracking/rest_store.py", line 57, in _call_endpoint
+[2025-11-03T16:24:59.055+0000] {subprocess.py:93} INFO -     return call_endpoint(self.get_host_creds(), endpoint, method, json_body, response_proto)
+[2025-11-03T16:24:59.059+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.7/site-packages/mlflow/utils/rest_utils.py", line 280, in call_endpoint
+[2025-11-03T16:24:59.060+0000] {subprocess.py:93} INFO -     response = verify_rest_response(response, endpoint)
+[2025-11-03T16:24:59.061+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.7/site-packages/mlflow/utils/rest_utils.py", line 214, in verify_rest_response
+[2025-11-03T16:24:59.062+0000] {subprocess.py:93} INFO -     error_code=get_error_code(response.status_code),
+[2025-11-03T16:24:59.063+0000] {subprocess.py:93} INFO - mlflow.exceptions.MlflowException: API request to endpoint /api/2.0/mlflow/experiments/get-by-name failed with error code 403 != 200. Response body: 'Invalid Host header - possible DNS rebinding attack detected'
+[2025-11-03T16:24:59.333+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2025-11-03T16:24:59.379+0000] {taskinstance.py:1847} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.7/site-packages/airflow/operators/bash.py", line 211, in execute
+    f"Bash command failed. The command returned a non-zero exit code {result.exit_code}."
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2025-11-03T16:24:59.420+0000] {taskinstance.py:1373} INFO - Marking task as FAILED. dag_id=pump_model_factory, task_id=train_pump_2, execution_date=20251103T162450, start_date=20251103T162454, end_date=20251103T162459
+[2025-11-03T16:24:59.471+0000] {standard_task_runner.py:109} ERROR - Failed to execute job 12 for task train_pump_2 (Bash command failed. The command returned a non-zero exit code 1.; 219)
+[2025-11-03T16:24:59.509+0000] {local_task_job_runner.py:232} INFO - Task exited with return code 1
+[2025-11-03T16:24:59.634+0000] {taskinstance.py:2674} INFO - 0 downstream tasks scheduled from follow-on schedule check

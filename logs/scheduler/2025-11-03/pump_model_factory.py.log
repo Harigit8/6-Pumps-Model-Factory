@@ -1,0 +1,270 @@
+[2025-11-03T16:16:24.871+0000] {processor.py:156} INFO - Started process (PID=173) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:16:24.876+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:16:24.884+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:24.883+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:16:25.001+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:16:25.229+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:25.228+0000] {manager.py:504} INFO - Created Permission View: can edit on DAG:pump_model_factory
+[2025-11-03T16:16:25.236+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:25.236+0000] {manager.py:504} INFO - Created Permission View: can delete on DAG:pump_model_factory
+[2025-11-03T16:16:25.245+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:25.245+0000] {manager.py:504} INFO - Created Permission View: can read on DAG:pump_model_factory
+[2025-11-03T16:16:25.245+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:25.245+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:16:25.264+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:25.264+0000] {dag.py:2747} INFO - Creating ORM DAG for pump_model_factory
+[2025-11-03T16:16:25.433+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:25.432+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:16:25.457+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.591 seconds
+[2025-11-03T16:16:55.957+0000] {processor.py:156} INFO - Started process (PID=192) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:16:55.959+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:16:55.960+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:55.960+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:16:55.996+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:16:56.061+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:56.061+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:16:56.091+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:16:56.090+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:16:56.119+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.171 seconds
+[2025-11-03T16:17:26.305+0000] {processor.py:156} INFO - Started process (PID=288) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:17:26.306+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:17:26.307+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:17:26.307+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:17:26.342+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:17:26.392+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:17:26.392+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:17:26.412+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:17:26.412+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:17:26.424+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.125 seconds
+[2025-11-03T16:17:56.581+0000] {processor.py:156} INFO - Started process (PID=306) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:17:56.582+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:17:56.583+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:17:56.583+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:17:56.608+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:17:56.647+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:17:56.647+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:17:56.663+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:17:56.663+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:17:56.823+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.248 seconds
+[2025-11-03T16:18:26.917+0000] {processor.py:156} INFO - Started process (PID=324) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:18:26.918+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:18:26.919+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:18:26.918+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:18:26.954+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:18:26.987+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:18:26.986+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:18:27.190+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:18:27.190+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:18:27.199+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.288 seconds
+[2025-11-03T16:18:57.528+0000] {processor.py:156} INFO - Started process (PID=342) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:18:57.529+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:18:57.529+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:18:57.529+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:18:57.547+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:18:57.744+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:18:57.744+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:18:57.757+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:18:57.757+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:18:57.766+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.242 seconds
+[2025-11-03T16:19:28.131+0000] {processor.py:156} INFO - Started process (PID=360) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:19:28.132+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:19:28.133+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:19:28.133+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:19:28.338+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:19:28.367+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:19:28.367+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:19:28.380+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:19:28.380+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:19:28.389+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.272 seconds
+[2025-11-03T16:19:58.465+0000] {processor.py:156} INFO - Started process (PID=378) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:19:58.466+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:19:58.468+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:19:58.468+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:19:58.500+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:19:58.533+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:19:58.533+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:19:58.561+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:19:58.561+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:19:58.573+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.113 seconds
+[2025-11-03T16:20:28.947+0000] {processor.py:156} INFO - Started process (PID=396) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:20:28.949+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:20:28.950+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:20:28.949+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:20:28.978+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:20:29.013+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:20:29.013+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:20:29.033+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:20:29.033+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:20:29.044+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.106 seconds
+[2025-11-03T16:20:59.178+0000] {processor.py:156} INFO - Started process (PID=414) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:20:59.180+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:20:59.182+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:20:59.181+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:20:59.232+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:20:59.259+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:20:59.259+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:20:59.278+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:20:59.277+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:20:59.289+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.117 seconds
+[2025-11-03T16:21:30.323+0000] {processor.py:156} INFO - Started process (PID=432) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:21:30.324+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:21:30.325+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:21:30.325+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:21:30.346+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:21:30.386+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:21:30.386+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:21:30.404+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:21:30.404+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:21:30.415+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.100 seconds
+[2025-11-03T16:24:19.816+0000] {processor.py:156} INFO - Started process (PID=172) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:24:19.818+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:24:19.822+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:24:19.821+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:24:19.890+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:24:19.997+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:24:19.997+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:24:20.020+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:24:20.020+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:24:20.034+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.221 seconds
+[2025-11-03T16:24:50.353+0000] {processor.py:156} INFO - Started process (PID=191) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:24:50.355+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:24:50.356+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:24:50.356+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:24:50.386+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:24:50.427+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:24:50.427+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:24:50.449+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:24:50.449+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:24:50.460+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.115 seconds
+[2025-11-03T16:25:20.721+0000] {processor.py:156} INFO - Started process (PID=287) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:25:20.722+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:25:20.723+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:25:20.723+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:25:20.748+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:25:20.787+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:25:20.787+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:25:20.806+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:25:20.806+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:25:20.820+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.104 seconds
+[2025-11-03T16:25:51.061+0000] {processor.py:156} INFO - Started process (PID=305) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:25:51.062+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:25:51.063+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:25:51.063+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:25:51.088+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:25:51.130+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:25:51.130+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:25:51.316+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:25:51.316+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:25:51.325+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.279 seconds
+[2025-11-03T16:26:21.783+0000] {processor.py:156} INFO - Started process (PID=323) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:26:21.784+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:26:21.785+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:26:21.785+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:26:21.820+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:26:21.869+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:26:21.869+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:26:22.049+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:26:22.049+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:26:22.058+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.285 seconds
+[2025-11-03T16:30:48.528+0000] {processor.py:156} INFO - Started process (PID=173) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:30:48.533+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:30:48.536+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:30:48.536+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:30:48.647+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:30:48.705+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:30:48.705+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:30:48.732+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:30:48.732+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:30:48.758+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.237 seconds
+[2025-11-03T16:31:18.838+0000] {processor.py:156} INFO - Started process (PID=310) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:31:18.840+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:31:18.843+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:31:18.842+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:31:18.889+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:31:18.904+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:31:18.903+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:31:18.933+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:31:18.933+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:31:18.946+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.112 seconds
+[2025-11-03T16:31:49.313+0000] {processor.py:156} INFO - Started process (PID=328) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:31:49.316+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:31:49.318+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:31:49.318+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:31:49.357+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:31:49.421+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:31:49.420+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:31:49.458+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:31:49.458+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:31:49.479+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.171 seconds
+[2025-11-03T16:32:19.786+0000] {processor.py:156} INFO - Started process (PID=346) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:32:19.791+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:32:19.797+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:32:19.797+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:32:19.834+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:32:19.890+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:32:19.890+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:32:20.041+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:32:20.041+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:32:20.338+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.579 seconds
+[2025-11-03T16:32:50.887+0000] {processor.py:156} INFO - Started process (PID=364) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:32:50.893+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:32:50.896+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:32:50.896+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:32:50.953+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:32:50.996+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:32:50.996+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:32:51.269+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:32:51.269+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:32:51.283+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.403 seconds
+[2025-11-03T16:33:22.428+0000] {processor.py:156} INFO - Started process (PID=382) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:33:22.430+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:33:22.433+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:33:22.433+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:33:22.502+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:33:23.141+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:33:23.141+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:33:23.205+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:33:23.205+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:33:23.222+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.800 seconds
+[2025-11-03T16:33:53.359+0000] {processor.py:156} INFO - Started process (PID=400) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:33:53.362+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:33:53.363+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:33:53.363+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:33:53.677+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:33:53.712+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:33:53.712+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:33:53.731+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:33:53.731+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:33:53.745+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.392 seconds
+[2025-11-03T16:34:23.958+0000] {processor.py:156} INFO - Started process (PID=478) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:34:23.960+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:34:23.961+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:34:23.961+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:34:23.988+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:34:24.053+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:34:24.052+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:34:24.138+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:34:24.138+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:34:24.217+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.275 seconds
+[2025-11-03T16:34:54.903+0000] {processor.py:156} INFO - Started process (PID=503) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:34:54.908+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:34:54.913+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:34:54.913+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:34:54.983+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:34:55.106+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:34:55.106+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:34:55.150+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:34:55.150+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:34:55.194+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.310 seconds
+[2025-11-03T16:35:25.438+0000] {processor.py:156} INFO - Started process (PID=640) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:35:25.441+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:35:25.445+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:35:25.444+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:35:25.478+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:35:25.524+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:35:25.524+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:35:25.800+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:35:25.800+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:35:25.841+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.424 seconds
+[2025-11-03T16:35:56.439+0000] {processor.py:156} INFO - Started process (PID=658) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:35:56.443+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:35:56.446+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:35:56.446+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:35:56.490+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:35:56.551+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:35:56.551+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:35:56.587+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:35:56.587+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:35:56.608+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.174 seconds
+[2025-11-03T16:36:27.045+0000] {processor.py:156} INFO - Started process (PID=676) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:36:27.053+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:36:27.055+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:36:27.055+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:36:27.193+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:36:27.272+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:36:27.272+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:36:27.322+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:36:27.321+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:36:27.358+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.345 seconds
+[2025-11-03T16:36:57.785+0000] {processor.py:156} INFO - Started process (PID=694) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:36:57.787+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:36:57.788+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:36:57.787+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:36:57.837+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:36:57.904+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:36:57.903+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:36:57.954+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:36:57.954+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:36:57.987+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.213 seconds
+[2025-11-03T16:37:28.658+0000] {processor.py:156} INFO - Started process (PID=712) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:37:28.668+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:37:28.671+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:37:28.670+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:37:28.756+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:37:28.938+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:37:28.937+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:37:29.007+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:37:29.007+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:37:29.051+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.426 seconds
+[2025-11-03T16:37:59.605+0000] {processor.py:156} INFO - Started process (PID=730) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:37:59.608+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:37:59.612+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:37:59.612+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:37:59.716+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:37:59.796+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:37:59.796+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:37:59.875+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:37:59.875+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:37:59.941+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.341 seconds
+[2025-11-03T16:38:32.046+0000] {processor.py:156} INFO - Started process (PID=748) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:38:32.055+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:38:32.058+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:38:32.058+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:38:32.111+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:38:32.234+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:38:32.234+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:38:32.346+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:38:32.346+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:38:32.425+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.528 seconds
+[2025-11-03T16:39:02.896+0000] {processor.py:156} INFO - Started process (PID=838) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:39:02.898+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:39:02.899+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:39:02.899+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:39:02.917+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:39:02.949+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:39:02.949+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:39:02.973+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:39:02.973+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:39:02.989+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.097 seconds
+[2025-11-03T16:39:33.429+0000] {processor.py:156} INFO - Started process (PID=856) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:39:33.431+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:39:33.431+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:39:33.431+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:39:33.446+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:39:33.472+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:39:33.472+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:39:33.489+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:39:33.489+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:39:33.500+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.074 seconds
+[2025-11-03T16:40:03.800+0000] {processor.py:156} INFO - Started process (PID=874) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:40:03.802+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:40:03.802+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:40:03.802+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:40:03.821+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:40:03.848+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:40:03.848+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:40:03.868+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:40:03.868+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:40:03.885+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.091 seconds
+[2025-11-03T16:40:34.425+0000] {processor.py:156} INFO - Started process (PID=890) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:40:34.426+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:40:34.427+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:40:34.426+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:40:34.442+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:40:34.530+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:40:34.530+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:40:34.562+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:40:34.562+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:40:34.579+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.161 seconds
+[2025-11-03T16:41:05.009+0000] {processor.py:156} INFO - Started process (PID=897) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:41:05.011+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:41:05.012+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:41:05.012+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:41:05.048+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:41:05.159+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:41:05.158+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:41:05.186+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:41:05.186+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:41:05.215+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.213 seconds
+[2025-11-03T16:41:35.428+0000] {processor.py:156} INFO - Started process (PID=915) to work on /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:41:35.429+0000] {processor.py:799} INFO - Processing file /opt/airflow/dags/pump_model_factory.py for tasks to queue
+[2025-11-03T16:41:35.430+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:41:35.430+0000] {dagbag.py:541} INFO - Filling up the DagBag from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:41:35.456+0000] {processor.py:809} INFO - DAG(s) dict_keys(['pump_model_factory']) retrieved from /opt/airflow/dags/pump_model_factory.py
+[2025-11-03T16:41:35.512+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:41:35.512+0000] {dag.py:2726} INFO - Sync 1 DAGs
+[2025-11-03T16:41:35.536+0000] {logging_mixin.py:149} INFO - [2025-11-03T16:41:35.535+0000] {dag.py:3490} INFO - Setting next_dagrun for pump_model_factory to None, run_after=None
+[2025-11-03T16:41:35.555+0000] {processor.py:178} INFO - Processing /opt/airflow/dags/pump_model_factory.py took 0.144 seconds

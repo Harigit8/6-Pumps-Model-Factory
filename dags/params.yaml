@@ -1,0 +1,39 @@
+# data_split:
+#   test_size: 0.2
+#   random_state: 42
+# cross_validation:
+#   n_splits: 5
+
+
+# model_params:
+#   xgboost:
+#     objective: reg:squarederror
+#     n_estimators: 200
+#     max_depth: 10
+#     learning_rate: 0.05
+#     subsample: 0.8
+#     colsample_bytree: 0.8
+#     random_state: 42
+
+# feature_engineering:
+#   rolling_window: 4
+#   lags: [1, 2, 3]
+
+data_path: "data/processed/featured_pump_data.csv"
+data_split:
+  test_size: 0.2
+  random_state: 42
+cross_validation:
+  n_splits: 5
+model_params:
+  xgboost:
+    objective: reg:squarederror
+    n_estimators: 200
+    max_depth: 10
+    learning_rate: 0.05
+    subsample: 0.8
+    colsample_bytree: 0.8
+    random_state: 42
+feature_engineering:
+  rolling_window: 4
+  lags: [1, 2, 3]
